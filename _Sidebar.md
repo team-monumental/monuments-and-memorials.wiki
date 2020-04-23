@@ -11,3 +11,5 @@
     * [SCSS](https://github.com/team-monumental/monuments-and-memorials/wiki/Project-Structure#scss)
     * [NPM Packages](https://github.com/team-monumental/monuments-and-memorials/wiki/Project-Structure#npm-packages)
   * [Third Party APIs](https://github.com/team-monumental/monuments-and-memorials/wiki/Project-Structure#third-party-apis)
+* [VM Setup](https://github.com/team-monumental/monuments-and-memorials/wiki/VM-Setup)
+* [SSL/HTTPS Setup](https://github.com/team-monumental/monuments-and-memorials/wiki/SSL-&-HTTPS-Setup)
