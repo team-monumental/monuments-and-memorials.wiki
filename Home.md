@@ -1,0 +1,1 @@
+Welcome to the Monuments and Memorials wiki! This wiki is intended mainly for developers to get a grasp of the system, get the project running locally, and understand the different services in use.
