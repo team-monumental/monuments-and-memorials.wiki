@@ -59,7 +59,7 @@ psql postgres postgres
 Close the Postgres connection
 
 ```sql
-\q
+exit
 ```
 
 ##### Install Postgis and PG_TRGM
