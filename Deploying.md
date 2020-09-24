@@ -36,5 +36,5 @@
 
 6. View deployment
 
-   Staging:  https://ec2-52-23-205-95.compute-1.amazonaws.com:443
-   Production:  https://monuments.us.org/
+   * Staging:  https://ec2-52-23-205-95.compute-1.amazonaws.com:443
+   * Production:  https://monuments.us.org/
