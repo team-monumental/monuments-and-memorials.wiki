@@ -33,3 +33,8 @@
       ```
 
       Please note that if you do this, you will need to force push in the future to get the branch back to the real state of master. Because we don't use a bare repository on the server, you may end up needing to SSH into the server and manually fix up the git repository later if you end up pushing this way.
+
+6. View deployment
+
+   Staging:  https://ec2-52-23-205-95.compute-1.amazonaws.com:443
+   Production:  https://monuments.us.org/
