@@ -8,13 +8,19 @@
    git pull
    ```
 
-3. Add the VM as a git remote named `deploy`
+3. Add the VM as a git remote named `prod` for production deployments
 
    ```bash
-   git remote add deploy ubuntu@monuments.us.org:/home/monumental/monuments-and-memorials 
+   git remote add produbuntu@monuments.us.org:/home/monumental/monuments-and-memorials 
    ```
 
-4. Deploy
+4. Add the staging VM as a git remote named `preprod` for staging deployments
+
+   ```bash
+   git remote add preprod ubuntu@52.23.205.95:/home/ubuntu/monuments-and-memorials 
+   ```
+
+5. Deploy (replace `prod` with `preprod` for staging deployments)
 
    ```bash
    git push deploy master 
