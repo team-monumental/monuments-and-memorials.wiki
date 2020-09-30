@@ -23,13 +23,13 @@
 5. Deploy (replace `prod` with `preprod` for staging deployments)
 
    ```bash
-   git push deploy master 
+   git push prod master 
    ```
 
    1. If you're pushing from a branch other than master,
 
       ```bash
-      git push deploy my-branch:master
+      git push prod my-branch:master
       ```
 
       Please note that if you do this, you will need to force push in the future to get the branch back to the real state of master. Because we don't use a bare repository on the server, you may end up needing to SSH into the server and manually fix up the git repository later if you end up pushing this way.
