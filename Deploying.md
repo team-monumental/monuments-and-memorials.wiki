@@ -38,3 +38,40 @@
 
    * Staging:  https://ec2-52-23-205-95.compute-1.amazonaws.com:443
    * Production:  https://monuments.us.org/
+
+7. Troubleshooting if changes do not show
+
+   1. SSH into the VM
+      * Prod:
+        ```bash
+        ssh ubuntu@monuments.us.org
+        ```
+   
+      * Preprod:
+        ```bash
+        ssh ubuntu@52.23.205.95
+        ```
+   2. Navigate into the git repository
+      ```bash
+      cd monuments-and-memorials
+      ```
+   3. Check that all commits were pushed
+      ```bash
+      git log
+      ```
+      If not, fix by pushing again
+   4. Check that no uncommitted changes are overriding your commits
+      ```bash
+      git status
+      ```
+      If changes are present, fix with
+      ```bash
+      git reset --hard
+      ```
+   5. Rebuild and run the deployment
+      ```bash
+      cd .git
+      ./hooks/post-receive
+      ```
+
+   
