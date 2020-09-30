@@ -11,7 +11,7 @@
 3. Add the VM as a git remote named `prod` for production deployments
 
    ```bash
-   git remote add produbuntu@monuments.us.org:/home/monumental/monuments-and-memorials 
+   git remote add prod ubuntu@monuments.us.org:/home/monumental/monuments-and-memorials 
    ```
 
 4. Add the staging VM as a git remote named `preprod` for staging deployments
