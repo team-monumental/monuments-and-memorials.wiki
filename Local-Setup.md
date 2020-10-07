@@ -101,7 +101,7 @@
 
    1. At http://localhost:3000, click around and make sure the UI looks the same as https://monuments.us.org/ (without any data).
 
-   2. Click the sign up button and try to sign up. It should succeed. Now, connect to postgres and make yourself an admin user.
+   2. Click the sign up button and try to sign up. It should succeed. Now, connect to postgres, make yourself an admin user, and mark your email as verified.
 
       ```bash
       psql postgres postgres
@@ -109,6 +109,10 @@
 
       ```plsql
       UPDATE "user" SET role = 'ADMIN' RETURNING *;
+      ```
+
+      ```plsql
+      UPDATE "user" SET is_email_verified = true RETURNING *;
       ```
 
       You should see information about the user you just created returned.
