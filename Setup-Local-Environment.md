@@ -4,30 +4,30 @@
 3. Open IntelliJ
 4. At the splash page, click “Check out from Version Control”
     1. In the dropdown, select “Git”
-    * In the URL field, paste the link to the Git repository (https://github.com/team-monumental/monuments-and-memorials.git)
-    * Setup your location for your IntelliJ Project
-    * Click “Clone”
+    2. In the URL field, paste the link to the Git repository (https://github.com/team-monumental/monuments-and-memorials.git)
+    3. Setup your location for your IntelliJ Project
+    4. Click “Clone”
 5. When IntelliJ asks if you want it to create an IntelliJ IDEA project for the sources, click “No”
 6. On the splash page, click “Open”
-    * Navigate to where you saved your IntelliJ Project and click “Open”
+    1. Navigate to where you saved your IntelliJ Project and click “Open”
 7. Once the Project is open, open the “build.gradle” file
 8. Within the file editor window, right-click and select “Import Gradle Project”
-    * Once you click on this, a Gradle window should open
-    * Gradle will do initial configuration to setup the Gradle project
+    1. Once you click on this, a Gradle window should open
+    2. Gradle will do initial configuration to setup the Gradle project
 9. Once complete, you will be able to run the application
 10. Open src/main/java/com.monumental/Application.java
-    * Once you open this file, IntelliJ will tell you that the Project SDK is not defined
-    * Click “Setup SDK”
-    * A window will pop-up prompting you to select the Project SDK
-    * Select Java version 12.0.2 as downloaded earlier
-    * If necessary, allow IntelliJ index the project
+    1. Once you open this file, IntelliJ will tell you that the Project SDK is not defined
+    2. Click “Setup SDK”
+    3. A window will pop-up prompting you to select the Project SDK
+    4. Select Java version 12.0.2 as downloaded earlier
+    5. If necessary, allow IntelliJ index the project
 11. Once complete, right-click in Application.java and click “Run”
 12. This will start a local Spring/Boot Server
-    * If necessary, allow JDK access through the Firewall
+    1. If necessary, allow JDK access through the Firewall
 13. In a web browser, navigate to “localhost:8080/api/monuments”
-    * If everything worked, you should see an empty array
+    1. If everything worked, you should see an empty array
 
-Setting up the Local Database (Installing PostgreSQL 12.1 and PostGIS 3.0) [Windows]
+# Setting up the Local Database (Installing PostgreSQL 12.1 and PostGIS 3.0) [Windows]
 Download the appropriate PostgreSQL for your system. Be sure to download version 12.1 (https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 During installation, the installer will prompt you for a password for the database superuser. Set this to be “password”
 The installer will also prompt you for what port you want to listen on. Set this to be “5432”
