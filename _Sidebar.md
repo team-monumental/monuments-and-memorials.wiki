@@ -1,5 +1,4 @@
 * [Home](https://github.com/team-monumental/monuments-and-memorials/wiki)
-* [Local Setup](https://github.com/team-monumental/monuments-and-memorials/wiki/Local-Setup)
 * [Local Setup](https://github.com/team-monumental/monuments-and-memorials/wiki/Setup-Local-Environment)
 * [Deploying](https://github.com/team-monumental/monuments-and-memorials/wiki/Deploying)
 * [VM Setup](https://github.com/team-monumental/monuments-and-memorials/wiki/VM-Setup)
