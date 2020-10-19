@@ -71,10 +71,17 @@
 
 # Running the React Frontend
 1. In a terminal, navigate into the “client” directory.
-2. Run “npm install”.
-3. Run “npm start”.
-4. Run the backend using the instructions above.
-5. In a browser, navigate to “localhost:3000”.
+2. Run
+
+      ```bash
+      npm install
+      ```
+
+      ```bash
+      npm start
+      ```
+3. Run the backend using the instructions above (Setting Up Spring Boot Server).
+4. In a browser, navigate to “localhost:3000”.
 
 # Adding Users and Data
 1. Click the sign up button and try to sign up. It should succeed.
