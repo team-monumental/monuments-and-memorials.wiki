@@ -75,3 +75,24 @@
 3. Run “npm start”.
 4. Run the backend using the instructions above.
 5. In a browser, navigate to “localhost:3000”.
+
+# Adding Users and Data
+1. Click the sign up button and try to sign up. It should succeed.
+2. Now, connect to postgres, make yourself an admin user, and mark your email as verified.
+
+      ```bash
+      psql postgres postgres
+      ```
+
+      ```plsql
+      UPDATE "user" SET role = 'ADMIN' RETURNING *;
+      ```
+
+      ```plsql
+      UPDATE "user" SET is_email_verified = true RETURNING *;
+      ```
+
+      You should see information about the user you just created returned.
+
+3. In your browser, log out and log back in. You should now be able to access the admin panel.
+4. You can get some data into your database for testing by doing a bulk create from the admin panel using one of the initial data dumps from Dr. Decker's classes. The most up to date version in the Google Drive should upload without an warnings or errors.
