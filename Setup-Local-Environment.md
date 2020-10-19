@@ -3,7 +3,7 @@
 2. Download and install Java 12 SDK (https://www.oracle.com/technetwork/java/javase/downloads/jdk12-downloads-5295953.html)
 3. Open IntelliJ
 4. At the splash page, click “Check out from Version Control”
-    * In the dropdown, select “Git”
+    1. In the dropdown, select “Git”
     * In the URL field, paste the link to the Git repository (https://github.com/team-monumental/monuments-and-memorials.git)
     * Setup your location for your IntelliJ Project
     * Click “Clone”
