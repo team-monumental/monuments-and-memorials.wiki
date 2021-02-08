@@ -120,6 +120,11 @@ Add your `.env` file to `client/`. It should look like
 
 ```
 REACT_APP_GOOGLE_API_KEY=<Google API Client Key>
+REACT_APP_AWS_ACCESS_KEY_ID=<AWS Key ID>
+REACT_APP_AWS_SECRET_ACCESS_KEY=<AWS Secret Key>
+REACT_APP_ROLLBAR_CLIENT_KEY=<Rollbar Client ID>
+REACT_APP_ROLLBAR_SERVER_KEY=1<Rollbar Server ID>
+REACT_APP_ROLLBAR_ENV=p<development|preproduction|production>
 ```
 
 Run the build so that the server is ready to be run
