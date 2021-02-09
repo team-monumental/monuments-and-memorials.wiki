@@ -123,7 +123,6 @@ REACT_APP_GOOGLE_API_KEY=<Google API Client Key>
 REACT_APP_AWS_ACCESS_KEY_ID=<AWS Key ID>
 REACT_APP_AWS_SECRET_ACCESS_KEY=<AWS Secret Key>
 REACT_APP_ROLLBAR_CLIENT_KEY=<Rollbar Client ID>
-REACT_APP_ROLLBAR_SERVER_KEY=<Rollbar Server ID>
 REACT_APP_ROLLBAR_ENV=<development|preproduction|production>
 ```
 
@@ -154,6 +153,9 @@ This will open a file editor, where you should create the following
 Environment="SES_ACCESS_KEY_ID=<access key>"
 Environment="SES_SECRET_ACCESS_KEY=<access key>"
 Environment="PUBLIC_URL=https://monuments.us.org"
+Environment="GOOGLE_API_KEY=<Google API Key>"
+Environment="ROLLBAR_SERVER_KEY=<Rollbar Server Key>"
+Environment="ROLLBAR_ENV=<development|preproduction|production>"
 ```
 
 Next, add rules to the firewall to forward port 443 to port 8443
