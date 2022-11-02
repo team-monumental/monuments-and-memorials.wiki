@@ -1,6 +1,6 @@
 Github Action workflows are used to automate deployments to both staging and production. Once a PR is merged into either the staging or master branch, a workflow is kicked out that handles deployment. You can see a log of all workflows in the [Actions](https://github.com/team-monumental/monuments-and-memorials/actions) tab.
 
-##Steps
+## Deployment Steps
 
 1. Open a pull request from development to the desired environement (staging for staging ec2 or master for prod ec2)
 
