@@ -33,15 +33,17 @@ You can see a log of all workflows in the [Actions](https://github.com/team-monu
         ```bash
         ssh ubuntu@3.84.240.37
         ```
+
    2. Navigate into the git repository
       ```bash
       cd monuments-and-memorials
       ```
+
    3. Check that the PR commit was pulled
       ```bash
       git log
       ```
-      If not, fix by r
+
    4. Check that no uncommitted changes are preventing a pull
       ```bash
       git status
@@ -50,6 +52,7 @@ You can see a log of all workflows in the [Actions](https://github.com/team-monu
       ```bash
       git reset --hard
       ```
+
    5. Rebuild and run the deployment
       1. Return to the Actions tab on GitHub
       2. Navigate back to the action that was triggered by your PR merge
