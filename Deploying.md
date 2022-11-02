@@ -1,8 +1,8 @@
-Github Action workflows are used to automate deployments to both staging and production. Once a PR is merged into either the staging or master branch, a workflow is kicked out that handles deployment. The ssh-action workflow is used to remotely connect to the prod/staging EC2 from GitHub. A deploy script on the EC2 (deploy.sh) is remotely fired from GitHub. The script first pulls in the latest changes from GitHub, then builds both the client and backend, and restarts the systemctl service.
+Github Action workflows are used to automate deployments to both staging and production. Once a PR is merged into either the staging or master branch, a workflow is kicked off that handles deployment. The [ssh-action](https://github.com/appleboy/ssh-action) workflow is used to remotely connect to the prod/staging EC2 from GitHub. A deploy script on the EC2 (deploy.sh) is remotely fired from GitHub. The script first pulls in the latest changes, then builds both the client and backend and restarts the systemctl service.
+
+Both the staging and prod deploy workflows are located in `.github/workflows` of this repository.
 
 You can see a log of all workflows in the [Actions](https://github.com/team-monumental/monuments-and-memorials/actions) tab.
-
-For documentation on the ssh-action workflow, see this GitHub repo: https://github.com/appleboy/ssh-action
 
 ## Deployment Steps
 
