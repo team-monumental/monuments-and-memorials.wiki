@@ -1,38 +1,21 @@
-1. Complete [Local Setup](https://github.com/team-monumental/monuments-and-memorials/wiki/Local-Setup)
+Github Action workflows are used to automate deployments to both staging and production. Once a PR is merged into either the staging or master branch, a workflow is kicked out that handles deployment. You can see a log of all workflows in the [Actions](https://github.com/team-monumental/monuments-and-memorials/actions) tab.
 
-2. Checkout the version of the application you want to deploy (this should always be master)
+##Steps
 
-   ```bash
-   git fetch origin
-   git checkout -b master origin/master 
-   git pull
-   ```
+1. Open a pull request from development to the desired environement (staging for staging ec2 or master for prod ec2)
 
-3. Add the VM as a git remote named `prod` for production deployments
+2. Once the pull request is merged, navigate to the [Actions](https://github.com/team-monumental/monuments-and-memorials/actions) tab.
 
-   ```bash
-   git remote add prod ubuntu@monuments.us.org:/home/ubuntu/monuments-and-memorials 
-   ```
+3. On the left, select either Staging Deploy or Production Deploy
+- 
 
-4. Add the staging VM as a git remote named `preprod` for staging deployments
+4. Find the action that was initiated by your merged PR.
 
-   ```bash
-   git remote add preprod ubuntu@52.23.205.95:/home/ubuntu/monuments-and-memorials 
-   ```
+5. On the Jobs tab on the left, select "Deploy"
+
+6. 
 
 5. Deploy (replace `prod` with `preprod` for staging deployments)
-
-   ```bash
-   git push prod master 
-   ```
-
-   1. If you're pushing from a branch other than master,
-
-      ```bash
-      git push prod my-branch:master
-      ```
-
-      Please note that if you do this, you will need to force push in the future to get the branch back to the real state of master. Because we don't use a bare repository on the server, you may end up needing to SSH into the server and manually fix up the git repository later if you end up pushing this way.
 
 6. View deployment
 
