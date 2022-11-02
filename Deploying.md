@@ -6,7 +6,7 @@ You can see a log of all workflows in the [Actions](https://github.com/team-monu
 
 ## Deployment Steps
 
-1. Open a pull request from development to the desired environement (staging for staging ec2 or master for prod ec2)
+1. Open a pull request from development to the desired environment (staging for staging EC2 or master for prod EC2)
 
 2. Once the pull request is merged, navigate to the [Actions](https://github.com/team-monumental/monuments-and-memorials/actions) tab.
 
