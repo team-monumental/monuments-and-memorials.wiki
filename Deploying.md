@@ -12,7 +12,7 @@ You can see a log of all workflows in the [Actions](https://github.com/team-monu
 
 3. On the left, select either Staging Deploy or Production Deploy 
 
-4. Find the action that was initiated by your merged PR.
+4. Merging your PR will automatically initiate a new action - it should be shown on this page.
 
 5. Verify that the workflow was successful (green checkmark)
 
