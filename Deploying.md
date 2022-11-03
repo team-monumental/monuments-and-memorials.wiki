@@ -52,6 +52,16 @@ You can see a log of all workflows in the [Actions](https://github.com/team-monu
       ```bash
       git reset --hard
       ```
+      ```
+
+   4. Check that no uncommitted changes are preventing a pull
+      ```bash
+      git status
+      ```
+      If changes are present, fix with
+      ```bash
+      git reset --hard
+      ```
 
     5. If there are no apparent issues with Git, check the systemctl process
        ```sudo journalctl -u monumental.service -n 100```
