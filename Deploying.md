@@ -53,7 +53,7 @@ You can see a log of all workflows in the [Actions](https://github.com/team-monu
       git reset --hard
       ```
     5. If there are no apparent issues with Git, check the systemctl process
-       `sudo journalctl -u monumental.service -n 100`
+       ```sudo journalctl -u monumental.service -n 100```
 
    5. Rebuild and run the deployment
       1. Return to the Actions tab on GitHub
