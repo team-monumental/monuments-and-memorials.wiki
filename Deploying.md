@@ -52,7 +52,6 @@ You can see a log of all workflows in the [Actions](https://github.com/team-monu
       ```bash
       git reset --hard
       ```
-      ```
 
    4. Check that no uncommitted changes are preventing a pull
       ```bash
