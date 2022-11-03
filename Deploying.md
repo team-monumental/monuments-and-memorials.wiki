@@ -52,6 +52,7 @@ You can see a log of all workflows in the [Actions](https://github.com/team-monu
       ```bash
       git reset --hard
       ```
+
     5. If there are no apparent issues with Git, check the systemctl process
        ```sudo journalctl -u monumental.service -n 100```
 
