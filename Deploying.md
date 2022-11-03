@@ -53,7 +53,7 @@ You can see a log of all workflows in the [Actions](https://github.com/team-monu
       git reset --hard
       ```
 
-   4. Check that no uncommitted changes are preventing a pull
+   4. If there are no apparent issues with Git, check the systemctl service:
       ```bash
       sudo journalctl -u monumental.service -n 100
       ```
